@@ -1,29 +1,74 @@
-<h1 align="center">Hi 👋, I'm Priyank</h1>
-<h3 align="center">Experienced Software Engineer | Laravel, Vuejs, MySql, Wordpress Expert</h3>
+<h1 align="center">Hi, I'm Priyank 👋</h1>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/gohilpriyank/" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="Priyank" height="40" width="40" /></a>
-<a href="https://x.com/gohilpriyank" style="margin-left: 20px;" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/5/53/X_logo_2023_original.svg" alt="Priyank" height="40" width="40" /></a>
-<a href="https://stackoverflow.com/users/3559070/priyank" style="margin-left: 20px;" target="blank"><img align="center" src="https://stackoverflow.design/assets/img/logos/so/logo-stackoverflow.svg" alt="Priyank" height="40" /></a>
+<p align="center">
+  <b>Full-stack engineer · Laravel · WordPress / WooCommerce · Vue & React</b><br/>
+  I build and run production web platforms, mostly e-commerce and clinical software for UK pharmacies.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-<a href="https://www.php.net/" target="_blank" rel="noreferrer"> <img src="https://www.php.net/images/logos/new-php-logo.svg" alt="git" height="40"/> </a> 
-<a href="https://laravel.com/" target="_blank" style="margin-left: 20px;" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Laravel.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://vuejs.org/" target="_blank" style="margin-left: 20px;" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Vue.js_Logo_2.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://react.dev/" target="_blank" style="margin-left: 20px;" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" style="margin-left: 20px;" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-<a href="https://www.typescriptlang.org/" target="_blank" style="margin-left: 20px;" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://wordpress.org/" target="_blank" style="margin-left: 20px;" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/WordPress_blue_logo.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://codeigniter.com/" target="_blank" style="margin-left: 20px;" rel="noreferrer"> <img src="https://codeigniter.com/assets/icons/44521256.png" alt="git" width="50"/> </a> 
-<a href="https://git-scm.com/" target="_blank" style="margin-left: 20px;" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>  
-<a href="https://www.mysql.com/" style="margin-left: 20px;" target="_blank" rel="noreferrer"> <img src="https://www.mysql.com/common/logos/logo-mysql-170x115.png" alt="mysql" height="40"/> </a>
-<a href="https://nodejs.org" style="margin-left: 20px;" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40"/> </a> 
-<a href="https://www.jetbrains.com/" style="margin-left: 20px;" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/en/0/08/JetBrains_beam_logo.svg" alt="postman" width="40" height="40"/> </a> 
-<a href="https://postman.com" style="margin-left: 20px;" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> 
+<p align="center">
+  <a href="https://www.linkedin.com/in/gohilpriyank/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/gohilpriyank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://stackoverflow.com/users/3559070/priyank"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=priyank57&show_icons=true&locale=en&layout=compact" alt="Priyank" /></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=priyank57&" alt="Priyank" /></p>
+---
+
+### 👨‍💻 About me
+
+- 🏥 I build and maintain a **multi-pharmacy WooCommerce platform** for the UK market
+- 🧩 I specialise in **custom WordPress plugins** and complex order, payment and role-based workflows
+- 🛠️ I'm building a **clinical back-office SaaS** for pharmacies with Laravel
+- 👥 I lead a small product team and like working close to the people who use what we ship
+- 🌱 Currently sharpening **React + TypeScript** and building with AI coding tools
+- 📍 Ahmedabad, India
+
+### 🌐 Live projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **[Health9.ai](https://health9.ai)** | AI health assistant: talk through your symptoms with an AI avatar over live voice and video, then get a personal care plan | Next.js · Node.js / Express · Docker · OpenAI Realtime |
+| **[QRFY.uk](https://qrfy.uk)** | Free QR code generator for links and text, with PNG and SVG downloads and no signup | React · TypeScript · Vite · Tailwind · Cloudflare Pages |
+
+### 🚀 What I do best
+
+| Area | What that looks like |
+| --- | --- |
+| **WordPress & WooCommerce** | Custom plugins, themes, multi-store order lifecycles, checkout and fulfilment workflows |
+| **Laravel applications** | SaaS back offices, REST APIs, queues, role and permission systems |
+| **Integrations** | Stripe, PayPal, Twilio and other third-party APIs |
+| **Performance & reliability** | Query tuning, caching, debugging production issues at scale |
+
+### 🧰 Tech stack
+
+**Backend**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Frontend**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Platforms & tools**
+
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![PhpStorm](https://img.shields.io/badge/PhpStorm-000000?style=flat-square&logo=phpstorm&logoColor=white)
+
+---
+
+<p align="center">
+  💬 Want to talk Laravel, WordPress or pharmacy tech? <a href="https://www.linkedin.com/in/gohilpriyank/">Message me on LinkedIn</a>.
+</p>
